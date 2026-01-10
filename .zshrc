@@ -110,9 +110,18 @@ source $ZSH/oh-my-zsh.sh
 
 alias gst='git status'
 alias gb='git branch'
+alias gc='git commit'
 alias gco='git checkout'
+alias gcp='git cherry-pick'
 alias gd='git diff'
 alias gdt='git difftool'
+alias gf='git fetch'
+alias gfo='git fetch origin'
+alias gl='git pull'
+alias gp='git push -u origin HEAD'
+alias gitls='git log --oneline -10'
+alias gsuir='git submodule update --init --recursive'
+alias grh='git reset --hard'
 
 alias ..2="cd ../.."
 alias ..3="cd ../../.."
@@ -123,3 +132,9 @@ alias ..7="cd ../../../../../../.."
 alias ..8="cd ../../../../../../../.."
 alias ..9="cd ../../../../../../../../.."
 alias ..10="cd ../../../../../../../../../.."
+
+alias less='less -N'
+alias retcode='echo $?'
+
+# ESP
+alias get_idf='. $HOME/esp/esp-idf/export.sh'
