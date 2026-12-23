@@ -136,5 +136,7 @@ alias ..10="cd ../../../../../../../../../.."
 alias less='less -N'
 alias retcode='echo $?'
 
+alias treetime='tree -D --timefmt="%Y-%m-%d %H:%M"'
+
 # ESP
 alias get_idf='. $HOME/esp/esp-idf/export.sh'
